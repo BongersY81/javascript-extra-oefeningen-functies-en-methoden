@@ -9,6 +9,13 @@
 // 300 geeft true
 
 
+function biggerNumber(number) {
+    return number > 0
+}
+
+console.log(biggerNumber(-3));
+console.log(biggerNumber(0));
+console.log(biggerNumber(300));
 
 /* Opdracht 2 */
 // Schrijf een functie die twee getallen verwacht en teruggeeft of ze, opgetelt, gróter zijn dan 100.
@@ -16,6 +23,8 @@
 // 1 en 23 geeft false
 // 8 en 92 geeft false
 // 89 en 14 geeft true
+
+
 
 
 
